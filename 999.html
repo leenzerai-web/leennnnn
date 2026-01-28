@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رحلة بصريّة إلى مادبا | توثيق تصويري بكاميرات Canon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700&family=Cairo:wght@300;400;600&family=El+Messiri:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #f8f3ed; /* بيج دافئ وناعم */
+            --text-color: #3a2c1c;
+            --accent-color: #6d4c3d; /* بني دافئ */
+            --accent-light: #9c7c6b;
+            --accent-dark: #4a3326;
+            --border-color: #d4c6b8;
+            --shadow: rgba(109, 76, 61, 0.15);
+            --transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --gradient: linear-gradient(135deg, #6d4c3d 0%, #9c7c6b 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Almarai', 'Cairo', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+        
+        /* شعار كبير في الأعلى - مكان لشعارك الشخصي */
+        .main-header {
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, rgba(248, 243, 237, 0.98) 0%, rgba(255, 255, 255, 0.95) 100%);
+            border-bottom: 1px solid var(--border-color);
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 999;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+        }
+        
+        /* مكان لشعارك الشخصي هنا */
+        .custom-logo-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        .custom-logo-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 20px;
+            overflow: hidden;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 25px var(--shadow);
+            border: 3px solid white;
+            transition: var(--transition);
+            margin-bottom: 0.5rem;
+        }
+        
+        .custom-logo-img:hover {
+            transform: scale(1.05) rotate(5deg);
+            box-shadow: 0 12px 35px rgba(109, 76, 61, 0.25);
+        }
+        
+        .custom-logo-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .logo-title {
+            font-family: 'El Messiri', sans-serif;
+            font-weight: 700;
+            font-size: 2.5rem;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1.2;
+            margin-bottom: 0.3rem;
+        }
+        
+        .logo-subtitle {
+            font-size: 1.2rem;
+            color: var(--accent-light);
+            font-weight: 300;
+        }
+        
+        /* رسالة توجيهية */
+        .logo-instruction {
+            font-size: 0.9rem;
+            color: var(--accent-light);
+            background: rgba(157, 124, 107, 0.1);
+            padding: 0.5rem 1rem;
+            border-radius: 10px;
+            margin-top: 0.5rem;
+            border-right: 3px solid var(--accent-color);
+        }
+        
+        /* التنقل */
+        nav {
+            position: fixed;
+            top: 140px;
+            width: 100%;
+            background-color: rgba(248, 243, 237, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 0.8rem 2rem;
+            border-bottom: 1px solid var(--border-color);
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 3rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 400;
+            font-size: 1.2rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        /* الأقسام العامة */
+        section {
+            padding: 10rem 2rem 8rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            font-family: 'El Messiri', 'Cairo', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 4rem;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-align: center;
+            position: relative;
+            font-weight: 700;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 100px;
+            height: 4px;
+            background: var(--gradient);
+            border-radius: 4px;
+        }
+        
+        /* قسم البداية - صورة بالعرض */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+            margin-top: 140px;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 30%, rgba(157, 124, 107, 0.1) 0%, transparent 50%);
+            z-index: -1;
+        }
+        
+        .hero-image-container {
+            width: 90%;
+            max-width: 1000px;
+            height: 55vh; /* تعديل الارتفاع */
+            overflow: hidden;
+            border-radius: 25px;
+            box-shadow: 0 25px 60px var(--shadow);
+            margin-bottom: 3rem;
+            transform: translateY(20px);
+            opacity: 0;
+            animation: heroImageAppear 1.5s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+            animation-delay: 0.3s;
+        }
+        
+        @keyframes heroImageAppear {
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        .hero-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 1.2s cubic-bezier(0.19, 1, 0.22, 1);
+        }
+        
+        .hero-image-container:hover .hero-image {
+            transform: scale(1.03);
+        }
+        
+        .hero-text {
+            max-width: 800px;
+            transform: translateY(30px);
+            opacity: 0;
+            animation: heroTextAppear 1.2s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+            animation-delay: 0.8s;
+        }
+        
+        @keyframes heroTextAppear {
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        .hero-title {
+            font-family: 'El Messiri', sans-serif;
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.5rem;
+            color: var(--accent-light);
+            margin-bottom: 2rem;
+        }
+        
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2.5s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-15px); }
+            60% { transform: translateX(-50%) translateY(-7px); }
+        }
+        
+        .scroll-indicator i {
+            font-size: 2.2rem;
+            color: var(--accent-color);
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 0.6; }
+            50% { opacity: 1; }
+            100% { opacity: 0.6; }
+        }
+        
+        /* قسم مدينة مادبا */
+        .madaba-content {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+        
+        .madaba-text {
+            font-size: 1.3rem;
+            line-height: 2.2;
+            text-align: justify;
+            padding: 0 1rem;
+        }
+        
+        /* قسم السياحة في مادبا */
+        .tourism-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+        
+        .tourism-item {
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .tourism-item:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tourism-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            margin: 0 auto 1.5rem;
+        }
+        
+        .tourism-title {
+            font-family: 'El Messiri', sans-serif;
+            font-size: 1.8rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+        
+        .tourism-desc {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        /* قسم التصوير */
+        .canon-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+        
+        .canon-text {
+            font-size: 1.3rem;
+            line-height: 2.2;
+            padding: 0 1rem;
+        }
+        
+        .canon-features {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+        
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            border-radius: 15px;
+            transition: var(--transition);
+        }
+        
+        .feature:hover {
+            background: rgba(157, 124, 107, 0.1);
+            transform: translateX(-10px);
+        }
+        
+        .feature i {
+            color: var(--accent-color);
+            font-size: 1.8rem;
+            margin-top: 0.3rem;
+            transition: var(--transition);
+        }
+        
+        .feature:hover i {
+            transform: scale(1.2);
+        }
+        
+        .feature h3 {
+            font-family: 'El Messiri', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent-dark);
+        }
+        
+        /* معرض الصور - صور بالطول أطول */
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 12rem;
+            margin: 5rem 0;
+        }
+        
+        .photo-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3rem;
+        }
+        
+        .photo-container {
+            width: 65%; /* عرض أقل للصور الطويلة */
+            max-width: 600px; /* أقصى عرض أقل */
+            height: 95vh; /* ارتفاع أكبر للصور الطويلة */
+            overflow: hidden;
+            border-radius: 25px;
+            box-shadow: 0 20px 50px var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .photo-container:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 70px rgba(109, 76, 61, 0.25);
+        }
+        
+        .photo-container::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0,0,0,0) 70%, rgba(0,0,0,0.1) 100%);
+            pointer-events: none;
+            border-radius: 25px;
+        }
+        
+        .photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 1.5s cubic-bezier(0.19, 1, 0.22, 1);
+        }
+        
+        .photo-container:hover .photo {
+            transform: scale(1.05);
+        }
+        
+        .photo-info {
+            text-align: center;
+            max-width: 800px;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+        
+        .photo-info:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .photo-title {
+            font-family: 'El Messiri', sans-serif;
+            font-size: 2.2rem;
+            color: var(--accent-color);
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .photo-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 60px;
+            height: 3px;
+            background: var(--gradient);
+            border-radius: 3px;
+            transition: width 0.5s ease;
+        }
+        
+        .photo-info:hover .photo-title::after {
+            width: 100px;
+        }
+        
+        .photo-description {
+            font-size: 1.2rem;
+            line-height: 2;
+            color: var(--text-color);
+        }
+        
+        /* قسم التواصل */
+        .contact {
+            background: linear-gradient(135deg, rgba(248, 243, 237, 0.9) 0%, rgba(255, 255, 255, 0.8) 100%);
+            border-radius: 30px;
+            padding: 5rem;
+            box-shadow: 0 20px 60px rgba(109, 76, 61, 0.1);
+        }
+        
+        .contact-form {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .form-group {
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+            color: var(--accent-dark);
+            font-size: 1.2rem;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 1.2rem 1.5rem;
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            font-family: 'Almarai', sans-serif;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(109, 76, 61, 0.2);
+        }
+        
+        .form-control textarea {
+            min-height: 180px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: var(--gradient);
+            color: white;
+            border: none;
+            padding: 1.2rem 3rem;
+            font-size: 1.3rem;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: 'El Messiri', sans-serif;
+            font-weight: 600;
+            display: block;
+            margin: 3rem auto 0;
+            box-shadow: 0 8px 20px rgba(109, 76, 61, 0.3);
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(109, 76, 61, 0.4);
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 5rem;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            padding: 2rem;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            min-width: 200px;
+        }
+        
+        .contact-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .contact-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+        }
+        
+        .contact-text {
+            text-align: center;
+            font-size: 1.1rem;
+        }
+        
+        /* التذييل */
+        footer {
+            background: var(--gradient);
+            padding: 5rem 2rem;
+            text-align: center;
+            margin-top: 6rem;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.1;
+        }
+        
+        .footer-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .footer-text {
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            line-height: 1.9;
+            opacity: 0.9;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .social-link {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3rem;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+        
+        .social-link:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.1rem;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        /* تجاوبية الموقع */
+        @media (max-width: 1200px) {
+            section {
+                padding: 9rem 2rem 7rem;
+            }
+            
+            .photo-container {
+                height: 85vh;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .canon-content {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+            
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .contact {
+                padding: 4rem 2rem;
+            }
+            
+            .photo-container {
+                width: 75%;
+                height: 75vh;
+            }
+            
+            .logo-title {
+                font-size: 2rem;
+            }
+            
+            .custom-logo-img {
+                width: 80px;
+                height: 80px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero {
+                height: 90vh;
+            }
+            
+            .hero-image-container {
+                height: 50vh;
+            }
+            
+            .hero-title {
+                font-size: 2.3rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            section {
+                padding: 8rem 1.5rem 6rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+            
+            .gallery {
+                gap: 9rem;
+            }
+            
+            .photo-container {
+                width: 85%;
+                height: 65vh;
+            }
+            
+            .contact-info {
+                gap: 2rem;
+            }
+            
+            .contact-item {
+                min-width: 150px;
+                padding: 1.5rem;
+            }
+            
+            .tourism-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .main-header {
+                padding: 0.8rem 1rem;
+            }
+            
+            .header-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .custom-logo-img {
+                width: 70px;
+                height: 70px;
+            }
+            
+            .logo-title {
+                font-size: 1.8rem;
+            }
+            
+            .logo-subtitle {
+                font-size: 1rem;
+            }
+            
+            .logo-instruction {
+                font-size: 0.8rem;
+                padding: 0.4rem 0.8rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero {
+                height: 85vh;
+            }
+            
+            .hero-image-container {
+                height: 40vh;
+            }
+            
+            section {
+                padding: 7rem 1rem 5rem;
+            }
+            
+            .photo-container {
+                width: 95%;
+                height: 55vh;
+            }
+            
+            .contact {
+                padding: 3rem 1.5rem;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .contact-item {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .logo-title {
+                font-size: 1.5rem;
+            }
+            
+            .logo-subtitle {
+                font-size: 0.9rem;
+            }
+        }
+        
+        @media (max-width: 400px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .photo-container {
+                height: 50vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- شعار رئيسي كبير مع مكان لشعارك الشخصي -->
+    <header class="main-header">
+        <div class="header-container">
+          <div class="custom-logo-placeholder">
+                <div>
+                <!-- هنا ضع رابط صورتك الشخصية --></div>
+                <div class="logo-instruction">
+                  <!-- تعليمات لاستبدال الشعار -->
+              <span id="logoInstruction"><img src="صور/Screenshot_2025-12-22_090105-removebg-preview.png" width="212" height="70" alt=""/>&nbsp;</span> </div>
+            </div>
+            
+            <div class="logo-text">
+                <h1 class="logo-title">رحلة بصريّة إلى مادبا</h1>
+                <p class="logo-subtitle">توثيق تصويري باستخدام كاميرات Canon</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- شريط التنقل -->
+    <nav>
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="#home">البداية</a></li>
+                <li><a href="#madaba">مدينة مادبا</a></li>
+                <li><a href="#tourism">السياحة في مادبا</a></li>
+                <li><a href="#canon">التصوير بـ Canon</a></li>
+                <li><a href="#gallery">معرض الصور</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- قسم البداية - صورة بالعرض -->
+    <section id="home" class="hero">
+        <div class="hero-image-container">
+            <img src="صور/Picture5.png" alt="منظر لمدينة مادبا" class="hero-image">
+        </div>
+        <div class="hero-text">
+            <h2 class="hero-title">رحلة بصريّة إلى مادبا</h2>
+            <p class="hero-subtitle">توثيق تصويري باستخدام كاميرات Canon | رحلة استكشافية في مدينة الفسيفساء والتراث</p>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- قسم مدينة مادبا -->
+    <section id="madaba">
+        <h2 class="section-title" data-aos="fade-down">مدينة مادبا</h2>
+        <div class="madaba-content">
+            <div class="madaba-text" data-aos="fade-up" data-aos-delay="200">
+                <p>تُعرف مادبا باسم "مدينة الفسيفساء"، وهي إحدى أقدم المدن التاريخية في الأردن، تبعد حوالي 30 كيلومترًا جنوب العاصمة عمان. تمتاز المدينة بتاريخها العريق الذي يعود لآلاف السنين، حيث تقع على الطريق الملوكي الذي يربط بين مختلف الحضارات.</p>
+                
+                <p>خلال رحلتي إلى مادبا، اكتشفت أن جمال هذه المدينة لا يقتصر على فسيفسائها الشهيرة فقط، بل يمتد ليشمل العديد من المظاهر التراثية والعمارة التقليدية. التقطت صوراً للبساط التراثي الذي يعكس براعة الحرفيين المحليين، وزيارة لكنيسة الروم الأرثوذكس التي تمتاز بأعمدتها التاريخية الرائعة.</p>
+                
+                <p>كما استمتعت بتصوير شجرة الكريسماس المزينة في وسط المدينة والتي تعكس روح التعايش والاحتفالات المشتركة، والتقطت صوراً لبوابات الحارات القديمة التي تحمل ذكريات الأجيال وتروي حكايات الماضي العريق.</p>
+                
+                <p>رحلة التصوير في مادبا كانت تجربة ثرية جمعت بين التاريخ والتراث والجمال البصري، حيث وثقت بعين كاميرتي تفاصيل قد لا يلاحظها الزائر العادي، محاولاً نقل جوهر هذه المدينة الساحرة بكل أمانة وفنية.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم السياحة في مادبا -->
+    <section id="tourism">
+        <h2 class="section-title" data-aos="fade-down">السياحة في مادبا</h2>
+        <div class="madaba-content">
+            <div class="madaba-text" data-aos="fade-up" data-aos-delay="200">
+                <p>تعتبر مادبا وجهة سياحية مهمة في الأردن، تجذب الزوار من جميع أنحاء العالم بتراثها الفريد ومناخها المعتدل وطبيعتها الخلابة. تتميز المدينة بتنوع مقاصدها السياحية ما بين الدينية والتاريخية والترفيهية.</p>
+                
+                <p>إلى جانب المواقع الأثرية الشهيرة، تزخر مادبا بالعديد من الوجهات التي تستحق الزيارة، والتي قمت بتصوير بعضها خلال رحلتي. وتشمل هذه الوجهات الحرف اليدوية التقليدية والمواقع الدينية والعمارة التراثية التي تعكس هوية المدينة الأصيلة.</p>
+            </div>
+            
+            <div class="tourism-content">
+                <div class="tourism-item" data-aos="flip-left" data-aos-delay="300">
+                    <div class="tourism-icon">
+                        <i class="fas fa-rug"></i>
+                    </div>
+                    <h3 class="tourism-title">البساط التراثي</h3>
+                    <p class="tourism-desc">تشتهر مادبا بصناعة السجاد والبسط اليدوية التقليدية التي تعكس براعة الحرفيين المحليين. هذه الصناعة اليدوية تمرر من جيل إلى جيل وتحمل أنماطاً وزخارف فنية فريدة.</p>
+                </div>
+                
+                <div class="tourism-item" data-aos="flip-left" data-aos-delay="500">
+                    <div class="tourism-icon">
+                        <i class="fas fa-church"></i>
+                    </div>
+                    <h3 class="tourism-title">الكنائس التاريخية</h3>
+                    <p class="tourism-desc">تضم مادبا العديد من الكنائس التاريخية مثل كنيسة الروم الأرثوذكس التي تتميز بأعمدتها الأثرية الرائعة وتصميمها المعماري الفريد الذي يجمع بين القديم والحديث.</p>
+                </div>
+                
+                <div class="tourism-item" data-aos="flip-left" data-aos-delay="700">
+                    <div class="tourism-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3 class="tourism-title">شجرة الكريسماس</h3>
+                    <p class="tourism-desc">تعد شجرة الكريسماس في مادبا رمزاً للتعايش والاحتفالات المشتركة. تزين وسط المدينة سنوياً وتجمع السكان من مختلف الديانات في احتفالات مشتركة تعكس التسامح.</p>
+                </div>
+                
+                <div class="tourism-item" data-aos="flip-left" data-aos-delay="900">
+                    <div class="tourism-icon">
+                        <i class="fas fa-door-open"></i>
+                    </div>
+                    <h3 class="tourism-title">بوابات الحارات القديمة</h3>
+                    <p class="tourism-desc">تتميز حارات مادبا القديمة ببواباتها الخشبية المنقوشة التي تحمل ذكريات الأجيال. هذه البوابات تروي حكايات الماضي بأسلوب فني رائع وتعتبر جزءاً من التراث المعماري للمدينة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التصوير بـ Canon -->
+    <section id="canon">
+        <h2 class="section-title" data-aos="fade-down">التصوير بـ Canon</h2>
+        <div class="canon-content">
+            <div class="canon-text" data-aos="fade-right" data-aos-delay="200">
+                <p>استخدمت في توثيق هذه الرحلة كاميرات Canon من عائلة EOS R، والتي وفرت لي أدوات احترافية لالتقاط جوهر مدينة مادبا. تميزت هذه الكاميرات بأدائها المتميز في مختلف الظروف الضوئية، مما ساعدني على التقاط التفاصيل الدقيقة للتراث والعمارة التاريخية.</p>
+                
+                <p>كان التحدي الأكبر هو توثيق التفاصيل المعقدة للبساط التراثي والأعمدة الحجرية مع الحفاظ على الألوان الطبيعية. هنا برزت قدرة كاميرا Canon على تقديم ألوان دقيقة وواقعية، خاصة عند استخدام عدسة ماكرو لالتقاط أدق التفاصيل. نظام تثبيت الصورة المدمج ساعد كثيرًا في الصور التي التقطتها دون حامل ثلاثي القوائم.</p>
+                
+                <p>لقد أتاحت لي كاميرات Canon التقاط المشاهد الحية في أسواق مادبا بتقنية التصوير المتتابع السريع، بينما ساعدني مستشعر الصور الكامل على الحصول على صور ذات عمق ميداني ضحل مميز في صور البورتريه التي التقطتها للسكان المحليين.</p>
+                
+                <p>تجربة التصوير في مادبا باستخدام Canon كانت مزيجًا مثاليًا بين التقنية المتقدمة والجمال التراثي، حيث سمحت لي الكاميرا بتخليد لحظات قد لا تتكرر، ونقل مشاعر وأجواء هذه المدينة التاريخية بكل أمانة وفنية.</p>
+            </div>
+            <div class="canon-features" data-aos="fade-left" data-aos-delay="400">
+                <div class="feature">
+                    <i class="fas fa-camera"></i>
+                    <div>
+                        <h3>جودة فائقة</h3>
+                        <p>مستشعر كامل الإطار يلتقط أدق التفاصيل في البساط التراثي والعمارة التاريخية.</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-palette"></i>
+                    <div>
+                        <h3>ألوان واقعية</h3>
+                        <p>نظام الألوان في Canon يقدم ألوانًا دقيقة وطبيعية تنقل جمال مادبا بكل أمانة.</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-hand-holding"></i>
+                    <div>
+                        <h3>ثبات ممتاز</h3>
+                        <p>نظام تثبيت الصورة المدمج يمنح صورًا حادة حتى في ظروف الإضاءة المنخفضة.</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-sun"></i>
+                    <div>
+                        <h3>أداء ضوئي</h3>
+                        <p>أداء متميز في مختلف الظروف الضوئية من شمس منتصف النهار إلى الأضواء الخافتة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- معرض الصور - 6 صور بالطول أطول -->
+    <section id="gallery">
+        <h2 class="section-title" data-aos="fade-down">معرض الرحلة</h2>
+        <div class="gallery">
+            <!-- صورة 1 - بالطول -->
+            <div class="photo-item">
+              <div class="photo-info" data-aos="fade-up" data-aos-delay="300">
+                <h3 class="photo-title">البساط التراثي</h3>
+                    <p class="photo-description">بساط تراثي من صنع حرفيي مادبا، يظهر براعة النسيج اليدوي والأنماط الفنية التقليدية. استخدمت عدسة ماكرو للتركيز على التفاصيل الدقيقة للنسيج والألوان الطبيعية. التقطت الصورة في ورشة حرفية محلية حيث لا يزال الحرفيون يحافظون على هذه المهنة العريقة.</p>
+                </div>
+            </div>
+            
+            <!-- صورة 2 - بالطول -->
+            <div class="photo-item">
+                <div class="photo-container" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="صور/5873207038588947465.jpg" alt="كنيسة الروم في مادبا" class="photo">
+                </div>
+                <div class="photo-info" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="photo-title">المسجد الحسيني الكبير</h3>
+                    <p class="photo-description">أعمدة تاريخية في كنيسة الروم الأرثوذكس في مادبا، تعود للفترة البيزنطية. التقطت الصورة بزاوية منخفضة لإبراز عظمة الأعمدة وتفاصيل النقوش الحجرية. استخدمت إضاءة طبيعية تخترق من النوافذ العليا لتسليط الضوء على التفاصيل المعمارية.</p>
+                </div>
+            </div>
+            
+            <!-- صورة 3 - بالطول -->
+            <div class="photo-item">
+                <div class="photo-container" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="صور/2.png" alt="شجرة الكريسماس في مادبا" class="photo">
+                </div>
+                <div class="photo-info" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="photo-title">شجرة الكريسماس</h3>
+                    <p class="photo-description">شجرة الكريسماس المزينة في وسط مدينة مادبا، ترمز إلى التعايش والاحتفالات المشتركة. التقطت الصورة ليلاً لالتقاط أضواء الزينة المتلألئة. استخدمت سرعة غالق طويلة لالتقاط حركة الأضواء وتفاصيل الزخارف مع الحفاظ على حدة الصورة.</p>
+                </div>
+            </div>
+            
+            <!-- صورة 4 - بالطول -->
+            <div class="photo-item">
+                <div class="photo-container" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="صور/صورة الموقع.png" alt="بوابات الحارة القديمة" class="photo">
+                </div>
+                <div class="photo-info" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="photo-title">حارة جدودنا</h3>
+                    <p class="photo-description">بوابة خشبية منحوتة في حارة قديمة بمادبا، تمثل أحد نماذج العمارة التقليدية في المدينة. يظهر في الصورة تفاصيل النقوش الخشبية المعقدة التي تعكس المهارة اليدوية للنجارين التقليديين. استخدمت إضاءة جانبية لإبراز النقوش وإظهار عمق النحت على الخشب.</p>
+                </div>
+            </div>
+            
+            <!-- صورة 5 - بالطول -->
+            <div class="photo-item">
+                <div class="photo-container" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="صور/صورة الموووووقع 4.png" alt="تفاصيل معمارية في مادبا" class="photo">
+                </div>
+                <div class="photo-info" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="photo-title">تفاصيل معمارية</h3>
+                    <p class="photo-description">تفاصيل معمارية لواجهة أحد المباني التاريخية في مادبا. تظهر في الصورة الأنماط الزخرفية المنحوتة على الحجر والتي تعكس المهارة اليدوية للبنائين التقليديين. استخدمت إضاءة طبيعية جانبية لإبراز النقوش والحصول على تباين جميل بين الضوء والظل.</p>
+              </div>
+            </div>
+            
+            <!-- صورة 6 - بالطول -->
+            <div class="photo-item">
+                <div class="photo-container" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="صور/الصصصصصصصصصصصورة.png" alt="منظر عام لمادبا" class="photo">
+                </div>
+              <div class="photo-info" data-aos="fade-up" data-aos-delay="300"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <section id="contact">
+        <h2 class="section-title" data-aos="fade-down">تواصل معنا</h2>
+        <div class="contact" data-aos="fade-up" data-aos-delay="200">
+            <form class="contact-form" id="contactForm">
+                <div class="form-group" data-aos="fade-right" data-aos-delay="300">
+                    <label for="name">الاسم الكامل</label>
+                    <input type="text" id="name" class="form-control" placeholder="أدخل اسمك الكامل" required>
+                </div>
+                
+                <div class="form-group" data-aos="fade-left" data-aos-delay="400">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" class="form-control" placeholder="example@email.com" required>
+                </div>
+                
+                <div class="form-group" data-aos="fade-right" data-aos-delay="500">
+                    <label for="subject">الموضوع</label>
+                    <input type="text" id="subject" class="form-control" placeholder="موضوع الرسالة" required>
+                </div>
+                
+                <div class="form-group" data-aos="fade-left" data-aos-delay="600">
+                    <label for="message">الرسالة</label>
+                    <textarea id="message" class="form-control" placeholder="اكتب رسالتك هنا..." required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn" data-aos="zoom-in" data-aos-delay="700">إرسال الرسالة</button>
+            </form>
+            
+            <div class="contact-info">
+                <div class="contact-item" data-aos="flip-left" data-aos-delay="300">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>البريد الإلكتروني</h4>
+                        <p>leenzerai@gmail.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item" data-aos="flip-left" data-aos-delay="500">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>الهاتف</h4>
+                        <p>+962 7 86187381</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item" data-aos="flip-left" data-aos-delay="700">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>العنوان</h4>
+                        <p>مادبا، الأردن</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-text" data-aos="fade-up">
+                <p>هذا الموقع هو توثيق بصري لرحلة استكشافية إلى مدينة مادبا التاريخية في الأردن. جميع الصور تم التقاطها باستخدام كاميرات Canon بهدف إبراز جمال التراث الإنساني والطبيعة. الموقع يمثل واجبًا مدرسيًا يجمع بين مهارات التصوير الفوتوغرافي وتطوير الويب.</p>
+                <p>تم تصميم وتطوير الموقع بأسلوب حديث يعتمد على حركات ناعمة عند التمرير وتصميم هادئ يركز على المحتوى البصري. جميع النصوص من كتابة الطالبة بناءً على تجربة شخصية ورحلة حقيقية إلى مدينة مادبا.</p>
+            </div>
+            
+            <div class="social-links">
+                <a href="#" class="social-link" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" data-aos="zoom-in" data-aos-delay="400">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" data-aos="zoom-in" data-aos-delay="500">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+            
+            <p class="copyright" data-aos="fade-up" data-aos-delay="600">جميع الحقوق محفوظة    2026</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // تهيئة مكتبة AOS للحركات
+        AOS.init({
+            duration: 1000,
+            offset: 100,
+            once: true,
+            easing: 'ease-out-cubic',
+            mirror: true
+        });
+
+        // تأثير ناعم للتنقل عند التمرير
+        document.addEventListener('DOMContentLoaded', function() {
+            const nav = document.querySelector('nav');
+            const heroImage = document.querySelector('.hero-image-container');
+            const logoInstruction = document.getElementById('logoInstruction');
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    nav.style.padding = '0.5rem 2rem';
+                    nav.style.boxShadow = '0 10px 30px rgba(109, 76, 61, 0.15)';
+                } else {
+                    nav.style.padding = '0.8rem 2rem';
+                    nav.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.05)';
+                }
+                
+                // تأثير بارالاكس خفيف للصورة الرئيسية
+                if (heroImage && window.scrollY < window.innerHeight) {
+                    const scrolled = window.scrollY;
+                    const rate = scrolled * 0.3;
+                    heroImage.style.transform = `translateY(${20 - rate}px)`;
+                }
+            });
+
+            // إضافة تأثير عند النقر على روابط التنقل
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 140,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // إدارة نموذج التواصل
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // هنا يمكن إضافة كود لإرسال النموذج
+                    alert('شكرًا لك! تم استلام رسالتك بنجاح. سنتواصل معك قريبًا.');
+                    contactForm.reset();
+                    
+                    // تأثير بعد الإرسال
+                    const submitBtn = contactForm.querySelector('.submit-btn');
+                    submitBtn.innerHTML = '<i class="fas fa-check"></i> تم الإرسال';
+                    submitBtn.style.background = 'linear-gradient(135deg, #4CAF50 0%, #2E7D32 100%)';
+                    
+                    setTimeout(() => {
+                        submitBtn.innerHTML = 'إرسال الرسالة';
+                        submitBtn.style.background = 'var(--gradient)';
+                    }, 3000);
+                });
+            }
+
+            // إضافة تأثيرات إضافية للصور عند المرور عليها
+            document.querySelectorAll('.photo-container').forEach(container => {
+                container.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-15px) scale(1.02)';
+                });
+                
+                container.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(-10px)';
+                });
+            });
+
+            // تحديث تعليمات الشعار بعد النقر
+            logoInstruction.addEventListener('click', function() {
+                this.innerHTML = 'استبدل src في &lt;img id="customLogo"&gt; برابط صورتك';
+                setTimeout(() => {
+                    this.innerHTML = 'لإضافة شعارك: استبدل رابط الصورة في السطر 456';
+                }, 5000);
+            });
+        });
+    </script>
+</body>
+</html>
